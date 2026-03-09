@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Real Estate Innovation - Combining MagicBricks and Urban Value">
+  <title>Real Estate Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header class="navbar">
+    <div class="logo-container">
+      <img src="C:\Users\vijay\Desktop\R1\images\logo.png" alt="Real Estate Logo" class="logo">
+      <span class="logo-text">Real Estate Hub</span>
+    </div>
+
+    <div class="location">
+      <select id="location">
+        <option>Mumbai</option>
+        <option>Delhi</option>
+        <option>Bangalore</option>
+      </select>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#">Buy</a>
+      <a href="#">Rent</a>
+      <a href="#">Sell</a>
+      <a href="#">Home Loans</a>
+      <a href="#">Home Interiors</a>
+      <a href="#">Help</a>
+      <a href="#">Our Story</a>
+      <a href="#">Contact Us</a>
+    </nav>
+
+    <button class="post-property-btn">Post Property (FREE)</button>
+  </header>
+
+  <!-- Carousel Section -->
+  <section class="carousel">
+    <div class="carousel-slides">
+      <div class="slide">
+        <img src="C:\Users\vijay\Desktop\R1\images\slider1.webp" alt="Whispering Haven">
+        <div class="slide-text">Whispering Haven</div>
+      </div>
+      <div class="slide">
+        <img src="C:\Users\vijay\Desktop\R1\images\slider2.webp" alt="Mumbai">
+        <div class="slide-text">Mumbai</div>
+      </div>
+      <div class="slide">
+        <img src="C:\Users\vijay\Desktop\R1\images\slider3.webp" alt="Bangalore">
+        <div class="slide-text">Bangalore</div>
+      </div>
+      <div class="slide">
+        <img src="C:\Users\vijay\Desktop\R1\images\slider4.webp" alt="Delhi">
+        <div class="slide-text">Delhi</div>
+      </div>
+      <div class="slide">
+        <img src="C:\Users\vijay\Desktop\R1\images\slider5.webp" alt="Chennai">
+        <div class="slide-text">Chennai</div>
+      </div>
+      <div class="slide">
+        <img src="C:\Users\vijay\Desktop\R1\images\slider6.webp" alt="Ahmedabad">
+        <div class="slide-text">Ahmedabad</div>
+      </div>
+      <div class="slide">
+        <video class="responsive-video" loop muted autoplay playsinline>
+          <source src="https://d3dy70zhjs5mi1.cloudfront.net/s3fs-public/2023-07/2.%20Homepage_About_us_slider_CINE_NO6%20DJI_0010_Architecture_sec5to15_110423.mp4" type="video/mp4">
+        </video>
+        <div class="slide-text">Hyderabad</div>
+      </div>
+    </div>
+    <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="next" onclick="moveSlide(1)">&#10095;</button>
+  </section>
+ 
+  <!-- Hero Section -->
+  <main class="hero-section">
+    <h1>Find a home you'll <span>love</span></h1>
+    <div class="search-bar">
+      <input type="text" placeholder="Location">
+      <select>
+        <option>Flat +1</option>
+        <option>Flat +2</option>
+        <option>Flat +3</option>
+      </select>
+      <select>
+        <option>Budget</option>
+        <option>₹50 Lacs</option>
+        <option>₹1 Crore</option>
+      </select>
+      <button>Search</button>
+    </div>
+  </main>
+
+  <!-- Properties Overview Section -->
+  <section class="properties">
+    <h2>We've got properties for everyone</h2>
+    <div class="property-grid">
+      <div class="property-card">
+        <img src="C:\Users\vijay\Desktop\R1\owner-property.webp" alt="Owner Properties">
+        <p>14500 Owner Properties</p>
+      </div>
+      <div class="property-card">
+        <img src="C:\Users\vijay\Desktop\R1\new-projects.webp" alt="Projects">
+        <p>997 Projects</p>
+      </div>
+      <div class="property-card">
+        <img src="C:\Users\vijay\Desktop\R1\ready-to-move-in.webp" alt="Ready to Move">
+        <p>40040 Ready to Move</p>
+      </div>
+      <div class="property-card">
+        <img src="C:\Users\vijay\Desktop\R1\budget-homes.webp" alt="Budget Homes">
+        <p>2232 Budget Homes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Property Prediction Form -->
+  <div class="container">
+    <h1>Predict Property Price</h1>
+    <form id="predictionForm">
+      <label for="size">Property Size (sq ft):</label>
+      <input type="number" id="size" name="size" required>
+
+      <label for="num_rooms">Number of Rooms:</label>
+      <input type="number" id="num_rooms" name="num_rooms" required>
+
+      <label for="age">Property Age (years):</label>
+      <input type="number" id="age" name="age" required>
+
+      <label for="location">Location:</label>
+      <input type="text" id="location" name="location" required>
+
+      <label for="property_type">Property Type:</label>
+      <input type="text" id="property_type" name="property_type" required>
+
+      <button type="submit">Predict Price</button>
+    </form>
+    <div id="result"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-column">
+      <h4>About Real Estate Hub</h4>
+      <p>Founded in 2024, we have quickly established ourselves as leaders in real estate...</p>
+    </div>
+    <div class="footer-column">
+      <h4>Work With Us</h4>
+      <a href="#">Enquire</a>
+      <a href="#">Schedule a Site Visit</a>
+    </div>
+    <div class="footer-column">
+      <h4>Our Story</h4>
+      <a href="#">About Us</a>
+      <a href="#">Management</a>
+      <a href="#">Sustainability</a>
+      <a href="#">Design</a>
+    </div>
+    <div class="footer-column social-icons">
+      <h4>Follow Us On</h4>
+      <img src="facebook-icon.png" alt="Facebook">
+      <img src="twitter-icon.png" alt="Twitter">
+      <img src="instagram-icon.png" alt="Instagram">
+      <img src="youtube-icon.png" alt="YouTube">
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
